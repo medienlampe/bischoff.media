@@ -8,7 +8,7 @@
     "@11ty/eleventy-img": "^7.1.1",
     "eleventy-sass": "^3.0.0-beta.0",
     "jest": "^30.5.2",
-    "sass": "^1.108.2"
+    "sass": "^2.3.0"
   },
   "scripts": {
     "start": "eleventy --watch --serve",
